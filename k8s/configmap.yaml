@@ -1,0 +1,21 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: festival-rush-config
+  namespace: festival-rush
+data:
+  NODE_ENV: "production"
+  PORT: "5000"
+  MYSQL_HOST: "mysql-service"
+  MYSQL_PORT: "3306"
+  MYSQL_DATABASE: "festival_rush"
+  MYSQL_USER: "festival_user"
+  MONGODB_URI: "mongodb://mongodb-service:27017/festival_rush"
+  REDIS_HOST: "redis-service"
+  REDIS_PORT: "6379"
+  RABBITMQ_URL: "amqp://guest:guest@rabbitmq-service:5672"
+  CORS_ORIGIN: "https://your-domain.com"
+  RATE_LIMIT_WINDOW_MS: "900000"
+  RATE_LIMIT_MAX_REQUESTS: "100"
+  JWT_EXPIRE: "7d"
+  REACT_APP_API_URL: "https://your-domain.com/api"
